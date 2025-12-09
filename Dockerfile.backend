@@ -1,0 +1,21 @@
+FROM node:20-alpine
+
+WORKDIR /app
+
+RUN apk add --no-cache \
+    cairo-dev \
+    jpeg-dev \
+    pango-dev \
+    giflib-dev \
+    pixman-dev \
+    build-base
+
+COPY backend/package*.json ./
+RUN npm ci --only=production
+
+COPY backend/ .
+COPY Fonts/ ./assets/fonts/
+
+EXPOSE 3000
+
+CMD ["npm", "start"]

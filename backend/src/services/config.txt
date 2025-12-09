@@ -1,0 +1,56 @@
+# -------------------------------------------------------
+# CONFIGURAÇÕES DE LAYOUT DA CARTA
+# -------------------------------------------------------
+
+# Dimensões da carta
+LARGURA = 744
+ALTURA = 1039
+
+# Margens e tamanhos
+MARGEM = 30
+
+# Posições dos elementos
+# Custo de mana (símbolos no canto superior direito)
+CUSTO_MANA_X = 660  # Posição X do primeiro símbolo (da direita)
+CUSTO_MANA_Y = 65  # Posição Y dos símbolos
+CUSTO_MANA_TAMANHO = 27  # Tamanho de cada símbolo
+CUSTO_MANA_ESPACAMENTO = 3  # Espaço entre símbolos
+
+NOME_X = 60
+NOME_Y = 60
+
+ARTE_X = 58
+ARTE_Y = 120
+ARTE_LARGURA = 629
+ARTE_ALTURA = 459
+
+# Comportamento da arte
+# 'crop' = Corta as bordas que ultrapassarem (sem distorcer)
+# 'fit' = Redimensiona para caber (pode distorcer)
+ARTE_MODO = "crop"
+
+TIPO_X = 70
+TIPO_Y = 595
+
+TEXTO_X = 70
+TEXTO_Y = 660
+TEXTO_LARGURA = 605
+
+# Poder/Resistência (P/T)
+PODER_X = 590  # Posição X da caixa (canto superior esquerdo)
+PODER_Y = 930  # Posição Y da caixa (canto superior esquerdo)
+PODER_LARGURA = 105  # Largura da caixa
+PODER_ALTURA = 50  # Altura da caixa
+
+# Tamanhos de fonte
+TAMANHO_FONTE_NOME = 32
+TAMANHO_FONTE_TIPO = 28
+TAMANHO_FONTE_TEXTO = 30
+TAMANHO_FONTE_TEXTO_MAX = 38  # Tamanho máximo para textos curtos
+TAMANHO_FONTE_PODER = 32
+
+# Tamanho do símbolo dentro do texto
+TAMANHO_SIMBOLO_TEXTO = 28
+
+# Ajuste de zoom da arte (1.0 = normal, >1.0 = mais zoom/crop)
+ARTE_ZOOM = 1.0
